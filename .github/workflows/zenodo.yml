@@ -13,6 +13,7 @@ env:
   RECORD: "25325613"
   ARCHIVE: TFlux.zip
   PREFIX: TFlux
+  TRANSFER: chunked     # or length; Zenodo answers 500 to uploads that declare more than 1 MiB
 
 permissions:
   contents: read
