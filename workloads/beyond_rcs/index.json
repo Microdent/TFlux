@@ -1,0 +1,30 @@
+{
+ "paths": {
+  "ki127-s8": {
+   "circuit": "ki127-s8",
+   "slice_rank": 28,
+   "n_slices": 2097152,
+   "flops_per_slice": 1088605638400,
+   "n_regions": 25,
+   "plan_sha256": "25707e6ac4a35944a81b3eeb7aefbf3a2e8ce1c6723b345d42d2d7dd60b7ce76"
+  },
+  "qaoa-n60-p4": {
+   "circuit": "qaoa-n60-p4",
+   "slice_rank": 28,
+   "n_slices": 16384,
+   "flops_per_slice": 507806864704,
+   "n_regions": 12,
+   "plan_sha256": "aa8e4d95b4518d0913677e566876b8869c762468750a5c36a4ce37bc056d1896"
+  },
+  "qaoa-n80-p3": {
+   "circuit": "qaoa-n80-p3",
+   "slice_rank": 28,
+   "n_slices": 524288,
+   "flops_per_slice": 488200618816,
+   "n_regions": 9,
+   "plan_sha256": "3f585e5268ccefa429489c1a324e0bd3523832a2f9c8c02869a1ac0ddbd9a06c",
+   "runner": "split",
+   "mode": "sequential"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+# The GPU software of our measurements, as conda-forge packages:
+#
+#   conda create -p .gpu-env --override-channels -c conda-forge --file gpu/requirements-conda.txt
+#   conda activate ./.gpu-env
+#
+# cuda-version 13.0 needs a driver that supports CUDA 13. With a driver that supports CUDA 12 only,
+# write 12.9.
+python=3.12
+numpy
+cutensor=2.8.1
+cutensornet=2.13.0=nompi*
+cuquantum-python=26.06
+cupy=14.2
+cuda-version=13.0
+cuda-nvcc
+cuda-cudart-dev
+cuda-nvml-dev
+libcublas-dev
+gxx_linux-64<15

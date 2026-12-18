@@ -1,0 +1,10 @@
+block,luts,ffs,bram36,urams,dsps
+512-PE engine,218053,375667,302,256,2288
+256-PE engine (mean of 5),95654,191857,302,256,1144
+All six engines,696323,1334953,1812,1536,8008
+Tile Stores (RRS),144925,326636,0,1536,0
+Remap Routers (TAR),327928,436927,0,0,0
+Compute Arrays (GSDC),75185,283050,0,0,8008
+Other engine logic,148285,288340,1812,0,0
+Whole design (incl. platform),866023,1518425,1820,1600,8016
+Utilization (%),33.6,29.5,48.7,83.1,73.9

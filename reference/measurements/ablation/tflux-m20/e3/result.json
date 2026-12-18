@@ -1,0 +1,130 @@
+{
+ "regions": [
+  {
+   "iteration": 0,
+   "region": "s185",
+   "sector": 0,
+   "wall_cycles": 625931,
+   "useful_macs": 154664960
+  },
+  {
+   "iteration": 0,
+   "region": "s197",
+   "sector": 0,
+   "wall_cycles": 6413262,
+   "useful_macs": 1627389952
+  },
+  {
+   "iteration": 0,
+   "region": "s213",
+   "sector": 0,
+   "wall_cycles": 22152617,
+   "useful_macs": 5435817984
+  },
+  {
+   "iteration": 0,
+   "region": "s222",
+   "sector": 0,
+   "wall_cycles": 5225190,
+   "useful_macs": 603979776
+  },
+  {
+   "iteration": 0,
+   "region": "s232",
+   "sector": 0,
+   "wall_cycles": 6208763,
+   "useful_macs": 1476395008
+  },
+  {
+   "iteration": 0,
+   "region": "s235",
+   "sector": 0,
+   "wall_cycles": 4696822,
+   "useful_macs": 1006632960
+  },
+  {
+   "iteration": 0,
+   "region": "s242",
+   "sector": 0,
+   "wall_cycles": 12649965,
+   "useful_macs": 2684354560
+  },
+  {
+   "iteration": 0,
+   "region": "s251",
+   "sector": 0,
+   "wall_cycles": 14755434,
+   "useful_macs": 3623878656
+  },
+  {
+   "iteration": 0,
+   "region": "s260",
+   "sector": 0,
+   "wall_cycles": 17428202,
+   "useful_macs": 3623878656
+  },
+  {
+   "iteration": 0,
+   "region": "s278",
+   "sector": 0,
+   "wall_cycles": 6870629,
+   "useful_macs": 1342177280
+  },
+  {
+   "iteration": 0,
+   "region": "s286",
+   "sector": 0,
+   "wall_cycles": 10668989,
+   "useful_macs": 2013265920
+  },
+  {
+   "iteration": 0,
+   "region": "s298",
+   "sector": 0,
+   "wall_cycles": 16872776,
+   "useful_macs": 4026531840
+  },
+  {
+   "iteration": 0,
+   "region": "s305",
+   "sector": 0,
+   "wall_cycles": 27397631,
+   "useful_macs": 6710886400
+  },
+  {
+   "iteration": 0,
+   "region": "s319",
+   "sector": 0,
+   "wall_cycles": 14778121,
+   "useful_macs": 3221225472
+  },
+  {
+   "iteration": 0,
+   "region": "s332",
+   "sector": 0,
+   "wall_cycles": 4429442,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s340",
+   "sector": 0,
+   "wall_cycles": 6736277,
+   "useful_macs": 1275068416
+  },
+  {
+   "iteration": 0,
+   "region": "s349",
+   "sector": 0,
+   "wall_cycles": 29190226,
+   "useful_macs": 7319060480
+  },
+  {
+   "iteration": 0,
+   "region": "s368",
+   "sector": 0,
+   "wall_cycles": 23588,
+   "useful_macs": 2097152
+  }
+ ]
+}

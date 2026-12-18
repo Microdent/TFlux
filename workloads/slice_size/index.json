@@ -1,0 +1,122 @@
+{
+ "paths": {
+  "m20-path1-r25": {
+   "circuit": "m20",
+   "slice_rank": 25,
+   "n_slices": 4398046511104,
+   "flops_per_slice": 55197323552,
+   "n_regions": 14,
+   "plan_sha256": "a20f60c59eabbf8807d74715e70115d6485e2eafee4a38ac1d0021dd29789776",
+   "power": false
+  },
+  "m20-path1-r26": {
+   "circuit": "m20",
+   "slice_rank": 26,
+   "n_slices": 274877906944,
+   "flops_per_slice": 102762829216,
+   "n_regions": 14,
+   "plan_sha256": "538c1746baf7b132f824f2598d07a6c411a54d0c8e750763835cb2621c377505",
+   "power": false
+  },
+  "m20-path1-r27": {
+   "circuit": "m20",
+   "slice_rank": 27,
+   "n_slices": 17179869184,
+   "flops_per_slice": 208660651936,
+   "n_regions": 15,
+   "plan_sha256": "9743ad5e31600701f71f6398d2398ccc7e2b7725785819081048647892a25bc7",
+   "power": false
+  },
+  "m20-path1-r29": {
+   "circuit": "m20",
+   "slice_rank": 29,
+   "n_slices": 268435456,
+   "flops_per_slice": 736708422432,
+   "n_regions": 19,
+   "plan_sha256": "61fb67c349f1ecc26ba03ac38dc4487a4520fe0e996ca528f36b11eb19e5935c",
+   "power": false
+  },
+  "m20-path1-r30": {
+   "circuit": "m20",
+   "slice_rank": 30,
+   "n_slices": 16777216,
+   "flops_per_slice": 2570139368736,
+   "n_regions": 20,
+   "plan_sha256": "4ae2a97c89169851b7a59c8b6ee3500b8224bf5ea9c2eeef327ed4a98b681258"
+  },
+  "m20-path1-r31": {
+   "circuit": "m20",
+   "slice_rank": 31,
+   "n_slices": 4194304,
+   "flops_per_slice": 6564458965280,
+   "n_regions": 20,
+   "plan_sha256": "0020a79704ecf38148745c822c0fe0d26b67cafdce436e9d11a149f8cb4d47db",
+   "runner": "lease",
+   "mode": "sequential",
+   "engines": {
+    "0": {
+     "lease": "capacity",
+     "slices": [
+      0
+     ]
+    }
+   }
+  },
+  "zcz-path1-r30": {
+   "circuit": "zcz",
+   "slice_rank": 30,
+   "n_slices": 2251799813685248,
+   "flops_per_slice": 3683399609536,
+   "n_regions": 26,
+   "plan_sha256": "ed88bd831a3f75a2fe65ec54a8e9dc21611135390f4c8507200f07a66fb7a458"
+  },
+  "zcz-path1-r31": {
+   "circuit": "zcz",
+   "slice_rank": 31,
+   "n_slices": 281474976710656,
+   "flops_per_slice": 6836014660544,
+   "n_regions": 25,
+   "plan_sha256": "70b2dba3e116ceabecf86bbf16831fdfc04112e1dd6b57b12f8365cdbcd1d8f4",
+   "runner": "lease",
+   "mode": "sequential",
+   "engines": {
+    "0": {
+     "lease": "partner",
+     "slices": [
+      0
+     ]
+    },
+    "4": {
+     "lease": "capacity",
+     "slices": [
+      2
+     ]
+    },
+    "5": {
+     "lease": "capacity",
+     "slices": [
+      3
+     ]
+    }
+   }
+  },
+  "zcz-path1-r32": {
+   "circuit": "zcz",
+   "slice_rank": 32,
+   "n_slices": 70368744177664,
+   "flops_per_slice": 10608606577216,
+   "n_regions": 26,
+   "plan_sha256": "100f0bdb174bee57aa248028a29c226cce33926dde37ab066b1acbc3b536408c",
+   "runner": "lease",
+   "mode": "sequential",
+   "engines": {
+    "0": {
+     "lease": "capacity",
+     "slices": [
+      0
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2547 @@
+{
+ "card": true,
+ "workloads": "main",
+ "paths": {
+  "m10-path2": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 3.3,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 1,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 3.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 65.9,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 154.84253333333334,
+     "min": 136.793,
+     "max": 168.816
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 70.03333333333333,
+     "min": 66.0,
+     "max": 74.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 73.6565,
+     "min": 73.374,
+     "max": 73.876
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 78.480625,
+     "min": 78.119,
+     "max": 78.628
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 68.5,
+     "min": 68.0,
+     "max": 69.0
+    },
+    "engines": {
+     "0": {
+      "passes": 1040,
+      "runs": 5200,
+      "busy_fraction": 0.672014753289211,
+      "cycles": 9086712938,
+      "average_clock_mhz": 300.04589035034866,
+      "checked_bytes": 131072
+     },
+     "1": {
+      "passes": 743,
+      "runs": 3713,
+      "busy_fraction": 0.8331290968938901,
+      "cycles": 13099937864,
+      "average_clock_mhz": 348.9125696760569,
+      "checked_bytes": 131072
+     },
+     "2": {
+      "passes": 731,
+      "runs": 3652,
+      "busy_fraction": 0.8392922338793609,
+      "cycles": 12651515581,
+      "average_clock_mhz": 334.49453926973763,
+      "checked_bytes": 131072
+     },
+     "3": {
+      "passes": 726,
+      "runs": 3628,
+      "busy_fraction": 0.8357425237757786,
+      "cycles": 12569223585,
+      "average_clock_mhz": 333.7302958172382,
+      "checked_bytes": 131072
+     },
+     "4": {
+      "passes": 743,
+      "runs": 3713,
+      "busy_fraction": 0.837740921214408,
+      "cycles": 13146464997,
+      "average_clock_mhz": 348.2241936861809,
+      "checked_bytes": 131072
+     },
+     "5": {
+      "passes": 741,
+      "runs": 3702,
+      "busy_fraction": 0.83350556085143,
+      "cycles": 13056139384,
+      "average_clock_mhz": 347.588947308741,
+      "checked_bytes": 131072
+     }
+    }
+   }
+  },
+  "m10-path6": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 5,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 4.0,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 68.9,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 168.41323333333335,
+     "min": 144.002,
+     "max": 181.633
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 86.66666666666667,
+     "min": 84.0,
+     "max": 89.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 84.12575,
+     "min": 83.621,
+     "max": 85.069
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 86.93025,
+     "min": 86.259,
+     "max": 87.81
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 82.75,
+     "min": 82.0,
+     "max": 83.0
+    },
+    "engines": {
+     "0": {
+      "passes": 1098,
+      "runs": 3292,
+      "busy_fraction": 0.6588393863991537,
+      "cycles": 9166618759,
+      "average_clock_mhz": 308.7174084333578,
+      "checked_bytes": 268435456
+     },
+     "1": {
+      "passes": 796,
+      "runs": 2387,
+      "busy_fraction": 0.8381419951415746,
+      "cycles": 13367993875,
+      "average_clock_mhz": 353.8996563183395,
+      "checked_bytes": 268435456
+     },
+     "2": {
+      "passes": 783,
+      "runs": 2347,
+      "busy_fraction": 0.8465724157381589,
+      "cycles": 13073433514,
+      "average_clock_mhz": 342.65498435429345,
+      "checked_bytes": 268435456
+     },
+     "3": {
+      "passes": 779,
+      "runs": 2335,
+      "busy_fraction": 0.8452042771656241,
+      "cycles": 13006356016,
+      "average_clock_mhz": 341.4486940010394,
+      "checked_bytes": 268435456
+     },
+     "4": {
+      "passes": 799,
+      "runs": 2397,
+      "busy_fraction": 0.841043171449001,
+      "cycles": 13449922229,
+      "average_clock_mhz": 354.8403415483408,
+      "checked_bytes": 268435456
+     },
+     "5": {
+      "passes": 796,
+      "runs": 2386,
+      "busy_fraction": 0.838995853741888,
+      "cycles": 13361096569,
+      "average_clock_mhz": 353.3570762899434,
+      "checked_bytes": 268435456
+     }
+    }
+   }
+  },
+  "m10-path3": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.3,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 2,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 4.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.5,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 150.0897666666667,
+     "min": 125.017,
+     "max": 173.088
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 76.4,
+     "min": 74.0,
+     "max": 79.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 77.86437500000001,
+     "min": 77.638,
+     "max": 78.069
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 81.48500000000001,
+     "min": 81.08,
+     "max": 81.828
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 73.875,
+     "min": 73.0,
+     "max": 75.0
+    },
+    "engines": {
+     "0": {
+      "passes": 832,
+      "runs": 4160,
+      "busy_fraction": 0.6494151035823216,
+      "cycles": 8678928096,
+      "average_clock_mhz": 296.5305249996059,
+      "checked_bytes": 33554432
+     },
+     "1": {
+      "passes": 621,
+      "runs": 3105,
+      "busy_fraction": 0.8378010758344904,
+      "cycles": 13151244375,
+      "average_clock_mhz": 348.29852495272536,
+      "checked_bytes": 33554432
+     },
+     "2": {
+      "passes": 605,
+      "runs": 3025,
+      "busy_fraction": 0.8395133200988569,
+      "cycles": 12668818128,
+      "average_clock_mhz": 334.8375930232183,
+      "checked_bytes": 33554432
+     },
+     "3": {
+      "passes": 602,
+      "runs": 3009,
+      "busy_fraction": 0.8369701269905551,
+      "cycles": 12598918970,
+      "average_clock_mhz": 334.00196845723093,
+      "checked_bytes": 33554432
+     },
+     "4": {
+      "passes": 613,
+      "runs": 3063,
+      "busy_fraction": 0.8361375432622024,
+      "cycles": 13087212939,
+      "average_clock_mhz": 347.29229308756385,
+      "checked_bytes": 33554432
+     },
+     "5": {
+      "passes": 613,
+      "runs": 3065,
+      "busy_fraction": 0.8314552675429607,
+      "cycles": 12975941335,
+      "average_clock_mhz": 346.27862584999565,
+      "checked_bytes": 33554432
+     }
+    }
+   }
+  },
+  "m10-path4": {
+   "slice_rank": 26,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.8,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 3,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 4.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.9,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 164.40473333333333,
+     "min": 138.545,
+     "max": 181.878
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 81.73333333333333,
+     "min": 79.0,
+     "max": 84.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 80.373625,
+     "min": 80.04,
+     "max": 80.793
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 84.255,
+     "min": 83.555,
+     "max": 85.048
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 78.125,
+     "min": 77.0,
+     "max": 79.0
+    },
+    "engines": {
+     "0": {
+      "passes": 1056,
+      "runs": 3168,
+      "busy_fraction": 0.6530111696032294,
+      "cycles": 9123653909,
+      "average_clock_mhz": 309.98922839244347,
+      "checked_bytes": 67108864
+     },
+     "1": {
+      "passes": 760,
+      "runs": 2279,
+      "busy_fraction": 0.8141377887846218,
+      "cycles": 13046260775,
+      "average_clock_mhz": 355.53843149416366,
+      "checked_bytes": 67108864
+     },
+     "2": {
+      "passes": 768,
+      "runs": 2303,
+      "busy_fraction": 0.8436910676554982,
+      "cycles": 13174546034,
+      "average_clock_mhz": 346.45801947846513,
+      "checked_bytes": 67108864
+     },
+     "3": {
+      "passes": 771,
+      "runs": 2312,
+      "busy_fraction": 0.8449128684048468,
+      "cycles": 13226012029,
+      "average_clock_mhz": 347.3084893138724,
+      "checked_bytes": 67108864
+     },
+     "4": {
+      "passes": 753,
+      "runs": 2258,
+      "busy_fraction": 0.8098372301307669,
+      "cycles": 12929531931,
+      "average_clock_mhz": 354.22847943001443,
+      "checked_bytes": 67108864
+     },
+     "5": {
+      "passes": 749,
+      "runs": 2246,
+      "busy_fraction": 0.8072672941482195,
+      "cycles": 12856939132,
+      "average_clock_mhz": 353.36102043692944,
+      "checked_bytes": 67108864
+     }
+    }
+   }
+  },
+  "m10-path5": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.9,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 4,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 4.3,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.1,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 156.47763333333333,
+     "min": 128.795,
+     "max": 177.448
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 84.1,
+     "min": 82.0,
+     "max": 86.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 82.74525,
+     "min": 82.314,
+     "max": 83.296
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 85.39675,
+     "min": 84.802,
+     "max": 86.265
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 80.375,
+     "min": 79.0,
+     "max": 82.0
+    },
+    "engines": {
+     "0": {
+      "passes": 803,
+      "runs": 4817,
+      "busy_fraction": 0.6225966699936667,
+      "cycles": 8142668004,
+      "average_clock_mhz": 290.21724773585765,
+      "checked_bytes": 131072
+     },
+     "1": {
+      "passes": 626,
+      "runs": 3753,
+      "busy_fraction": 0.8195986459353118,
+      "cycles": 12704462844,
+      "average_clock_mhz": 343.9682524334851,
+      "checked_bytes": 131072
+     },
+     "2": {
+      "passes": 610,
+      "runs": 3657,
+      "busy_fraction": 0.8249689938192041,
+      "cycles": 12309056566,
+      "average_clock_mhz": 331.09332570216253,
+      "checked_bytes": 131072
+     },
+     "3": {
+      "passes": 613,
+      "runs": 3674,
+      "busy_fraction": 0.8254980839551895,
+      "cycles": 12363821139,
+      "average_clock_mhz": 332.35324916231514,
+      "checked_bytes": 131072
+     },
+     "4": {
+      "passes": 631,
+      "runs": 3784,
+      "busy_fraction": 0.825384348919868,
+      "cycles": 12874029920,
+      "average_clock_mhz": 346.1159150423062,
+      "checked_bytes": 131072
+     },
+     "5": {
+      "passes": 632,
+      "runs": 3791,
+      "busy_fraction": 0.8228812075261228,
+      "cycles": 12824687548,
+      "average_clock_mhz": 345.8381772092869,
+      "checked_bytes": 131072
+     }
+    }
+   }
+  },
+  "m10-path1": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 3.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 1,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 3.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.2,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 173.4897333333333,
+     "min": 152.192,
+     "max": 189.092
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 89.43333333333334,
+     "min": 87.0,
+     "max": 91.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 85.05324999999999,
+     "min": 84.819,
+     "max": 85.548
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 88.59925000000001,
+     "min": 87.81,
+     "max": 89.273
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 84.75,
+     "min": 84.0,
+     "max": 86.0
+    },
+    "engines": {
+     "0": {
+      "passes": 1053,
+      "runs": 3158,
+      "busy_fraction": 0.7032077403013293,
+      "cycles": 9935413159,
+      "average_clock_mhz": 313.48999501038867,
+      "checked_bytes": 16777216
+     },
+     "1": {
+      "passes": 735,
+      "runs": 2203,
+      "busy_fraction": 0.8558563284228746,
+      "cycles": 13778378081,
+      "average_clock_mhz": 357.2059028579492,
+      "checked_bytes": 16777216
+     },
+     "2": {
+      "passes": 710,
+      "runs": 2128,
+      "busy_fraction": 0.8612620378501952,
+      "cycles": 13303307595,
+      "average_clock_mhz": 342.7249512859114,
+      "checked_bytes": 16777216
+     },
+     "3": {
+      "passes": 720,
+      "runs": 2160,
+      "busy_fraction": 0.8682325509581603,
+      "cycles": 13496978287,
+      "average_clock_mhz": 344.9227824887168,
+      "checked_bytes": 16777216
+     },
+     "4": {
+      "passes": 746,
+      "runs": 2237,
+      "busy_fraction": 0.8660906985928694,
+      "cycles": 13990823559,
+      "average_clock_mhz": 358.4274815912106,
+      "checked_bytes": 16777216
+     },
+     "5": {
+      "passes": 739,
+      "runs": 2215,
+      "busy_fraction": 0.8610996234522005,
+      "cycles": 13853193382,
+      "average_clock_mhz": 356.9586356983435,
+      "checked_bytes": 16777216
+     }
+    }
+   }
+  },
+  "m10-path7": {
+   "slice_rank": 25,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.7,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 5,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 3.8,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.5,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 165.84863333333337,
+     "min": 141.106,
+     "max": 196.833
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 89.46666666666667,
+     "min": 87.0,
+     "max": 91.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 87.053125,
+     "min": 86.508,
+     "max": 88.078
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 88.77425000000001,
+     "min": 87.793,
+     "max": 89.962
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 85.0,
+     "min": 84.0,
+     "max": 87.0
+    },
+    "engines": {
+     "0": {
+      "passes": 805,
+      "runs": 4828,
+      "busy_fraction": 0.5621414429775085,
+      "cycles": 7416032891,
+      "average_clock_mhz": 292.7135088740459,
+      "checked_bytes": 36700160
+     },
+     "1": {
+      "passes": 659,
+      "runs": 3952,
+      "busy_fraction": 0.7781507248539637,
+      "cycles": 12065513267,
+      "average_clock_mhz": 344.0319664620179,
+      "checked_bytes": 36700160
+     },
+     "2": {
+      "passes": 640,
+      "runs": 3838,
+      "busy_fraction": 0.7846985959157494,
+      "cycles": 11703829430,
+      "average_clock_mhz": 330.9343370305057,
+      "checked_bytes": 36700160
+     },
+     "3": {
+      "passes": 644,
+      "runs": 3862,
+      "busy_fraction": 0.7876673672012364,
+      "cycles": 11776934385,
+      "average_clock_mhz": 331.7463283012925,
+      "checked_bytes": 36700160
+     },
+     "4": {
+      "passes": 660,
+      "runs": 3958,
+      "busy_fraction": 0.7798624159643023,
+      "cycles": 12085941964,
+      "average_clock_mhz": 343.8580819099587,
+      "checked_bytes": 36700160
+     },
+     "5": {
+      "passes": 657,
+      "runs": 3938,
+      "busy_fraction": 0.7766073344682879,
+      "cycles": 12015334354,
+      "average_clock_mhz": 343.2820502704843,
+      "checked_bytes": 36700160
+     }
+    }
+   }
+  },
+  "m10-path8": {
+   "slice_rank": 26,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 4.7,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 2,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 4.6,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.3,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 167.43919999999994,
+     "min": 138.638,
+     "max": 199.448
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 90.63333333333334,
+     "min": 88.0,
+     "max": 93.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 86.9365,
+     "min": 86.305,
+     "max": 87.329
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 89.62437499999999,
+     "min": 89.012,
+     "max": 90.841
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 86.25,
+     "min": 85.0,
+     "max": 87.0
+    },
+    "engines": {
+     "0": {
+      "passes": 1104,
+      "runs": 3310,
+      "busy_fraction": 0.6646557836204854,
+      "cycles": 9174451705,
+      "average_clock_mhz": 306.2631119970439,
+      "checked_bytes": 33554432
+     },
+     "1": {
+      "passes": 814,
+      "runs": 2440,
+      "busy_fraction": 0.8395868095073272,
+      "cycles": 13402910616,
+      "average_clock_mhz": 354.1969970945863,
+      "checked_bytes": 33554432
+     },
+     "2": {
+      "passes": 787,
+      "runs": 2359,
+      "busy_fraction": 0.8443566900645235,
+      "cycles": 12950425789,
+      "average_clock_mhz": 340.3058848090548,
+      "checked_bytes": 33554432
+     },
+     "3": {
+      "passes": 795,
+      "runs": 2383,
+      "busy_fraction": 0.8501147049035507,
+      "cycles": 13081864151,
+      "average_clock_mhz": 341.43140633621573,
+      "checked_bytes": 33554432
+     },
+     "4": {
+      "passes": 852,
+      "runs": 2555,
+      "busy_fraction": 0.8658686707539082,
+      "cycles": 14036323126,
+      "average_clock_mhz": 359.67702039916514,
+      "checked_bytes": 33554432
+     },
+     "5": {
+      "passes": 854,
+      "runs": 2560,
+      "busy_fraction": 0.8662491180207186,
+      "cycles": 14061058621,
+      "average_clock_mhz": 360.15261619026376,
+      "checked_bytes": 33554432
+     }
+    }
+   }
+  },
+  "m10-path9": {
+   "slice_rank": 27,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 10.9,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 3,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 10.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 66.4,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 162.2414,
+     "min": 141.866,
+     "max": 184.197
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 90.33333333333333,
+     "min": 89.0,
+     "max": 92.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 87.710125,
+     "min": 87.267,
+     "max": 88.321
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 89.29062499999998,
+     "min": 88.305,
+     "max": 90.355
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 85.375,
+     "min": 84.0,
+     "max": 87.0
+    },
+    "engines": {
+     "0": {
+      "passes": 650,
+      "runs": 4546,
+      "busy_fraction": 0.6494874763911611,
+      "cycles": 8662057309,
+      "average_clock_mhz": 295.8859789379423,
+      "checked_bytes": 1081344
+     },
+     "1": {
+      "passes": 507,
+      "runs": 3545,
+      "busy_fraction": 0.8299119318391978,
+      "cycles": 12965314883,
+      "average_clock_mhz": 346.59729949155223,
+      "checked_bytes": 1081344
+     },
+     "2": {
+      "passes": 492,
+      "runs": 3440,
+      "busy_fraction": 0.8346616773891019,
+      "cycles": 12560022457,
+      "average_clock_mhz": 333.85205707704205,
+      "checked_bytes": 1081344
+     },
+     "3": {
+      "passes": 489,
+      "runs": 3419,
+      "busy_fraction": 0.8320549808866837,
+      "cycles": 12483356965,
+      "average_clock_mhz": 332.8537691428428,
+      "checked_bytes": 1081344
+     },
+     "4": {
+      "passes": 509,
+      "runs": 3559,
+      "busy_fraction": 0.8315359586202532,
+      "cycles": 13011552083,
+      "average_clock_mhz": 347.15400862422086,
+      "checked_bytes": 1081344
+     },
+     "5": {
+      "passes": 535,
+      "runs": 3741,
+      "busy_fraction": 0.8577880269352883,
+      "cycles": 13676197985,
+      "average_clock_mhz": 353.71991637665195,
+      "checked_bytes": 1081344
+     }
+    }
+   }
+  },
+  "m12-path2": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 46.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 1,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 45.2,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 72.7,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 185.9832333333333,
+     "min": 169.54,
+     "max": 197.317
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 95.2,
+     "min": 93.0,
+     "max": 98.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 89.87062499999999,
+     "min": 89.271,
+     "max": 90.557
+    },
+    "idle_after_w": {
+     "count": 9,
+     "mean": 93.469,
+     "min": 92.272,
+     "max": 94.567
+    },
+    "idle_after_c": {
+     "count": 9,
+     "mean": 90.22222222222223,
+     "min": 89.0,
+     "max": 91.0
+    },
+    "engines": {
+     "0": {
+      "passes": 128,
+      "runs": 1279,
+      "busy_fraction": 0.8940321747871353,
+      "cycles": 13521318896,
+      "average_clock_mhz": 331.956735701909,
+      "checked_bytes": 16777216
+     },
+     "1": {
+      "passes": 75,
+      "runs": 744,
+      "busy_fraction": 0.9516627813735089,
+      "cycles": 16036232369,
+      "average_clock_mhz": 369.8578444037717,
+      "checked_bytes": 16777216
+     },
+     "2": {
+      "passes": 73,
+      "runs": 726,
+      "busy_fraction": 0.9518723426659718,
+      "cycles": 15399684724,
+      "average_clock_mhz": 355.0983871359557,
+      "checked_bytes": 16777216
+     },
+     "3": {
+      "passes": 73,
+      "runs": 727,
+      "busy_fraction": 0.9543340471136366,
+      "cycles": 15448725953,
+      "average_clock_mhz": 355.31032627665303,
+      "checked_bytes": 16777216
+     },
+     "4": {
+      "passes": 74,
+      "runs": 735,
+      "busy_fraction": 0.9517919891973802,
+      "cycles": 16045734413,
+      "average_clock_mhz": 370.02675971475736,
+      "checked_bytes": 16777216
+     },
+     "5": {
+      "passes": 75,
+      "runs": 744,
+      "busy_fraction": 0.9517955501014204,
+      "cycles": 16027942078,
+      "average_clock_mhz": 369.61507219862557,
+      "checked_bytes": 16777216
+     }
+    }
+   }
+  },
+  "m12-path1": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 61.2,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 4,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 60.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 77.2,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 201.83258064516127,
+     "min": 184.607,
+     "max": 217.936
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 95.45161290322581,
+     "min": 91.0,
+     "max": 99.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 87.47312499999998,
+     "min": 86.775,
+     "max": 88.061
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 93.42237499999999,
+     "min": 92.28,
+     "max": 94.74
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 90.125,
+     "min": 89.0,
+     "max": 92.0
+    },
+    "engines": {
+     "0": {
+      "passes": 104,
+      "runs": 725,
+      "busy_fraction": 0.9177032677742825,
+      "cycles": 13995472207,
+      "average_clock_mhz": 334.71193693681937,
+      "checked_bytes": 268435456
+     },
+     "1": {
+      "passes": 61,
+      "runs": 423,
+      "busy_fraction": 0.963305097611629,
+      "cycles": 16337109831,
+      "average_clock_mhz": 372.21793316814933,
+      "checked_bytes": 268435456
+     },
+     "2": {
+      "passes": 59,
+      "runs": 408,
+      "busy_fraction": 0.9599736700940898,
+      "cycles": 15592376552,
+      "average_clock_mhz": 356.4830754175839,
+      "checked_bytes": 268435456
+     },
+     "3": {
+      "passes": 59,
+      "runs": 410,
+      "busy_fraction": 0.9663923067102004,
+      "cycles": 15753726112,
+      "average_clock_mhz": 357.7797446836493,
+      "checked_bytes": 268435456
+     },
+     "4": {
+      "passes": 60,
+      "runs": 415,
+      "busy_fraction": 0.9631445671308903,
+      "cycles": 16335088523,
+      "average_clock_mhz": 372.2339116396621,
+      "checked_bytes": 268435456
+     },
+     "5": {
+      "passes": 61,
+      "runs": 423,
+      "busy_fraction": 0.9624681154765568,
+      "cycles": 16331728481,
+      "average_clock_mhz": 372.41890849694363,
+      "checked_bytes": 268435456
+     }
+    }
+   }
+  },
+  "m12-path3": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 77.9,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 5,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 75.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 76.2,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 207.03003225806455,
+     "min": 187.403,
+     "max": 217.316
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 98.83870967741936,
+     "min": 95.0,
+     "max": 103.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 91.241625,
+     "min": 90.499,
+     "max": 92.264
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 96.40650000000001,
+     "min": 95.455,
+     "max": 97.984
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 93.25,
+     "min": 92.0,
+     "max": 95.0
+    },
+    "engines": {
+     "0": {
+      "passes": 96,
+      "runs": 763,
+      "busy_fraction": 0.8884669275203836,
+      "cycles": 13577353052,
+      "average_clock_mhz": 335.35231499586934,
+      "checked_bytes": 33554432
+     },
+     "1": {
+      "passes": 55,
+      "runs": 434,
+      "busy_fraction": 0.9347053555420171,
+      "cycles": 15856386242,
+      "average_clock_mhz": 372.26906530276534,
+      "checked_bytes": 33554432
+     },
+     "2": {
+      "passes": 54,
+      "runs": 427,
+      "busy_fraction": 0.9374725123139105,
+      "cycles": 15269334896,
+      "average_clock_mhz": 357.4283872455754,
+      "checked_bytes": 33554432
+     },
+     "3": {
+      "passes": 54,
+      "runs": 427,
+      "busy_fraction": 0.9371195348839308,
+      "cycles": 15268987506,
+      "average_clock_mhz": 357.5548821249677,
+      "checked_bytes": 33554432
+     },
+     "4": {
+      "passes": 54,
+      "runs": 427,
+      "busy_fraction": 0.9375832814695209,
+      "cycles": 15917105150,
+      "average_clock_mhz": 372.54753520378785,
+      "checked_bytes": 33554432
+     },
+     "5": {
+      "passes": 55,
+      "runs": 435,
+      "busy_fraction": 0.9378796331898867,
+      "cycles": 15915651099,
+      "average_clock_mhz": 372.3957954171131,
+      "checked_bytes": 33554432
+     }
+    }
+   }
+  },
+  "m12-path5": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 85.8,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 3,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 83.4,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 83.4,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 193.20580000000004,
+     "min": 177.959,
+     "max": 203.506
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 97.6,
+     "min": 94.0,
+     "max": 101.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 91.34225,
+     "min": 90.524,
+     "max": 92.272
+    },
+    "idle_after_w": {
+     "count": 9,
+     "mean": 95.03644444444444,
+     "min": 94.037,
+     "max": 96.249
+    },
+    "idle_after_c": {
+     "count": 9,
+     "mean": 92.22222222222223,
+     "min": 91.0,
+     "max": 94.0
+    },
+    "engines": {
+     "0": {
+      "passes": 80,
+      "runs": 480,
+      "busy_fraction": 0.9148483173385799,
+      "cycles": 14029642650,
+      "average_clock_mhz": 336.5686987407387,
+      "checked_bytes": 541065216
+     },
+     "1": {
+      "passes": 45,
+      "runs": 270,
+      "busy_fraction": 0.9525486802129299,
+      "cycles": 16174408682,
+      "average_clock_mhz": 372.663999634775,
+      "checked_bytes": 541065216
+     },
+     "2": {
+      "passes": 44,
+      "runs": 264,
+      "busy_fraction": 0.952714650607319,
+      "cycles": 15535279800,
+      "average_clock_mhz": 357.8758923164615,
+      "checked_bytes": 541065216
+     },
+     "3": {
+      "passes": 44,
+      "runs": 264,
+      "busy_fraction": 0.9523804681457648,
+      "cycles": 15534444176,
+      "average_clock_mhz": 357.9822115512426,
+      "checked_bytes": 541065216
+     },
+     "4": {
+      "passes": 45,
+      "runs": 266,
+      "busy_fraction": 0.9536282727912997,
+      "cycles": 16196116207,
+      "average_clock_mhz": 372.741693334471,
+      "checked_bytes": 541065216
+     },
+     "5": {
+      "passes": 46,
+      "runs": 272,
+      "busy_fraction": 0.9574128307367552,
+      "cycles": 16276287108,
+      "average_clock_mhz": 373.1060632773899,
+      "checked_bytes": 541065216
+     }
+    }
+   }
+  },
+  "m12-path4": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 113.0,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 2,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 112.1,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 80.8,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 191.6575333333334,
+     "min": 181.824,
+     "max": 201.893
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 97.93333333333334,
+     "min": 95.0,
+     "max": 101.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 92.87049999999999,
+     "min": 91.776,
+     "max": 94.043
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 95.712875,
+     "min": 94.794,
+     "max": 96.7
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 93.0,
+     "min": 92.0,
+     "max": 94.0
+    },
+    "engines": {
+     "0": {
+      "passes": 72,
+      "runs": 714,
+      "busy_fraction": 0.9382255751624963,
+      "cycles": 14375322722,
+      "average_clock_mhz": 336.2420037558992,
+      "checked_bytes": 201326592
+     },
+     "1": {
+      "passes": 40,
+      "runs": 398,
+      "busy_fraction": 0.9641611706676986,
+      "cycles": 16369699594,
+      "average_clock_mhz": 372.5912926559665,
+      "checked_bytes": 201326592
+     },
+     "2": {
+      "passes": 40,
+      "runs": 394,
+      "busy_fraction": 0.9684631267925558,
+      "cycles": 15790621947,
+      "average_clock_mhz": 357.81436743112096,
+      "checked_bytes": 201326592
+     },
+     "3": {
+      "passes": 40,
+      "runs": 394,
+      "busy_fraction": 0.9691230757383726,
+      "cycles": 15790301935,
+      "average_clock_mhz": 357.5634581485503,
+      "checked_bytes": 201326592
+     },
+     "4": {
+      "passes": 39,
+      "runs": 386,
+      "busy_fraction": 0.9657519582271675,
+      "cycles": 16403792757,
+      "average_clock_mhz": 372.75227734738985,
+      "checked_bytes": 201326592
+     },
+     "5": {
+      "passes": 40,
+      "runs": 399,
+      "busy_fraction": 0.9640247111810716,
+      "cycles": 16362321687,
+      "average_clock_mhz": 372.4760810804466,
+      "checked_bytes": 201326592
+     }
+    }
+   }
+  },
+  "m12-path8": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 47.3,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 5,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 46.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 84.6,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 189.03096774193548,
+     "min": 172.787,
+     "max": 199.688
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 97.19354838709677,
+     "min": 94.0,
+     "max": 100.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 92.10412500000001,
+     "min": 91.289,
+     "max": 93.061
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 95.1035,
+     "min": 94.054,
+     "max": 96.717
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 92.125,
+     "min": 91.0,
+     "max": 93.0
+    },
+    "engines": {
+     "0": {
+      "passes": 127,
+      "runs": 1267,
+      "busy_fraction": 0.888403637618299,
+      "cycles": 13428272354,
+      "average_clock_mhz": 331.71725255221713,
+      "checked_bytes": 1094713344
+     },
+     "1": {
+      "passes": 75,
+      "runs": 742,
+      "busy_fraction": 0.9457377265253246,
+      "cycles": 15971586983,
+      "average_clock_mhz": 370.625762236094,
+      "checked_bytes": 1094713344
+     },
+     "2": {
+      "passes": 73,
+      "runs": 723,
+      "busy_fraction": 0.9472789365931286,
+      "cycles": 15354409255,
+      "average_clock_mhz": 355.7242547750448,
+      "checked_bytes": 1094713344
+     },
+     "3": {
+      "passes": 73,
+      "runs": 723,
+      "busy_fraction": 0.9482182913858698,
+      "cycles": 15357780572,
+      "average_clock_mhz": 355.44988348960976,
+      "checked_bytes": 1094713344
+     },
+     "4": {
+      "passes": 73,
+      "runs": 726,
+      "busy_fraction": 0.9473287885570828,
+      "cycles": 15992422514,
+      "average_clock_mhz": 370.485970230562,
+      "checked_bytes": 1094713344
+     },
+     "5": {
+      "passes": 74,
+      "runs": 737,
+      "busy_fraction": 0.9457067205953656,
+      "cycles": 15953908893,
+      "average_clock_mhz": 370.22767441033506,
+      "checked_bytes": 1094713344
+     }
+    }
+   }
+  },
+  "m12-path7": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 72.6,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 4,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 71.6,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 79.8,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 198.72467741935483,
+     "min": 188.63,
+     "max": 211.605
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 98.35483870967742,
+     "min": 95.0,
+     "max": 101.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 91.93449999999999,
+     "min": 91.271,
+     "max": 92.759
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 97.22737500000002,
+     "min": 96.186,
+     "max": 98.49
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 93.25,
+     "min": 92.0,
+     "max": 95.0
+    },
+    "engines": {
+     "0": {
+      "passes": 94,
+      "runs": 842,
+      "busy_fraction": 0.9210408786488128,
+      "cycles": 14073534225,
+      "average_clock_mhz": 335.3857543548213,
+      "checked_bytes": 403701760
+     },
+     "1": {
+      "passes": 54,
+      "runs": 483,
+      "busy_fraction": 0.9575517608042906,
+      "cycles": 16218472989,
+      "average_clock_mhz": 371.76461165070845,
+      "checked_bytes": 403701760
+     },
+     "2": {
+      "passes": 53,
+      "runs": 474,
+      "busy_fraction": 0.9608575670784315,
+      "cycles": 15623954516,
+      "average_clock_mhz": 356.9047232845193,
+      "checked_bytes": 403701760
+     },
+     "3": {
+      "passes": 53,
+      "runs": 473,
+      "busy_fraction": 0.9570421371867358,
+      "cycles": 15552034095,
+      "average_clock_mhz": 356.6781326902613,
+      "checked_bytes": 403701760
+     },
+     "4": {
+      "passes": 53,
+      "runs": 474,
+      "busy_fraction": 0.9582665619327273,
+      "cycles": 16234639418,
+      "average_clock_mhz": 371.8575959724521,
+      "checked_bytes": 403701760
+     },
+     "5": {
+      "passes": 54,
+      "runs": 483,
+      "busy_fraction": 0.9573195214509989,
+      "cycles": 16210243358,
+      "average_clock_mhz": 371.6661114872248,
+      "checked_bytes": 403701760
+     }
+    }
+   }
+  },
+  "m12-path6": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 127.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 1,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 125.6,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 81.7,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 200.63303225806445,
+     "min": 188.009,
+     "max": 209.708
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 98.45161290322581,
+     "min": 94.0,
+     "max": 102.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 90.729375,
+     "min": 89.742,
+     "max": 91.515
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 96.20299999999999,
+     "min": 95.256,
+     "max": 97.29
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 93.0,
+     "min": 92.0,
+     "max": 95.0
+    },
+    "engines": {
+     "0": {
+      "passes": 60,
+      "runs": 533,
+      "busy_fraction": 0.9439949218390286,
+      "cycles": 14483521862,
+      "average_clock_mhz": 336.73919996433375,
+      "checked_bytes": 67239936
+     },
+     "1": {
+      "passes": 35,
+      "runs": 308,
+      "busy_fraction": 0.9681841139178402,
+      "cycles": 16446559365,
+      "average_clock_mhz": 372.826058172264,
+      "checked_bytes": 67239936
+     },
+     "2": {
+      "passes": 34,
+      "runs": 300,
+      "busy_fraction": 0.9690725386841762,
+      "cycles": 15813986551,
+      "average_clock_mhz": 358.1576508652634,
+      "checked_bytes": 67239936
+     },
+     "3": {
+      "passes": 34,
+      "runs": 300,
+      "busy_fraction": 0.9691119303417915,
+      "cycles": 15813550974,
+      "average_clock_mhz": 358.13322815494075,
+      "checked_bytes": 67239936
+     },
+     "4": {
+      "passes": 34,
+      "runs": 302,
+      "busy_fraction": 0.9667594814276078,
+      "cycles": 16436339630,
+      "average_clock_mhz": 373.1434487660514,
+      "checked_bytes": 67239936
+     },
+     "5": {
+      "passes": 35,
+      "runs": 308,
+      "busy_fraction": 0.9672103666493741,
+      "cycles": 16436159510,
+      "average_clock_mhz": 372.96541294925566,
+      "checked_bytes": 67239936
+     }
+    }
+   }
+  },
+  "m20-path1": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 61.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 5,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 61.0,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 72.1,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 190.88983333333337,
+     "min": 174.226,
+     "max": 209.771
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 95.86666666666666,
+     "min": 93.0,
+     "max": 99.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 88.45575000000001,
+     "min": 87.817,
+     "max": 89.07
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 94.49337499999999,
+     "min": 93.525,
+     "max": 95.724
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 91.25,
+     "min": 90.0,
+     "max": 93.0
+    },
+    "engines": {
+     "0": {
+      "passes": 122,
+      "runs": 2191,
+      "busy_fraction": 0.8711739055588793,
+      "cycles": 12817300051,
+      "average_clock_mhz": 326.4729835954868,
+      "checked_bytes": 32768
+     },
+     "1": {
+      "passes": 74,
+      "runs": 1329,
+      "busy_fraction": 0.941306365844475,
+      "cycles": 15545373481,
+      "average_clock_mhz": 366.4592768349517,
+      "checked_bytes": 32768
+     },
+     "2": {
+      "passes": 72,
+      "runs": 1292,
+      "busy_fraction": 0.9428226521280434,
+      "cycles": 14961412011,
+      "average_clock_mhz": 352.1260297022448,
+      "checked_bytes": 32768
+     },
+     "3": {
+      "passes": 72,
+      "runs": 1285,
+      "busy_fraction": 0.9389361080337826,
+      "cycles": 14852222981,
+      "average_clock_mhz": 351.00311890958955,
+      "checked_bytes": 32768
+     },
+     "4": {
+      "passes": 73,
+      "runs": 1309,
+      "busy_fraction": 0.9359105800286617,
+      "cycles": 15405314591,
+      "average_clock_mhz": 365.25129978581066,
+      "checked_bytes": 32768
+     },
+     "5": {
+      "passes": 73,
+      "runs": 1309,
+      "busy_fraction": 0.9322731387411436,
+      "cycles": 15299981148,
+      "average_clock_mhz": 364.1692568747758,
+      "checked_bytes": 32768
+     }
+    }
+   }
+  },
+  "m20-path2": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 99.2,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 3,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 98.7,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 99.1,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 196.14313333333334,
+     "min": 179.793,
+     "max": 209.041
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 96.0,
+     "min": 93.0,
+     "max": 99.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 91.56562499999998,
+     "min": 90.524,
+     "max": 92.264
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 94.68787500000002,
+     "min": 93.509,
+     "max": 96.257
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 91.25,
+     "min": 90.0,
+     "max": 93.0
+    },
+    "engines": {
+     "0": {
+      "passes": 84,
+      "runs": 1333,
+      "busy_fraction": 0.9240359151848865,
+      "cycles": 13930142765,
+      "average_clock_mhz": 334.5083229105494,
+      "checked_bytes": 2147745792
+     },
+     "1": {
+      "passes": 48,
+      "runs": 760,
+      "busy_fraction": 0.9624994082913981,
+      "cycles": 16100115604,
+      "average_clock_mhz": 371.166469007163,
+      "checked_bytes": 2147745792
+     },
+     "2": {
+      "passes": 46,
+      "runs": 734,
+      "busy_fraction": 0.9579959268121164,
+      "cycles": 15326247308,
+      "average_clock_mhz": 354.98694255859226,
+      "checked_bytes": 2147745792
+     },
+     "3": {
+      "passes": 46,
+      "runs": 726,
+      "busy_fraction": 0.9531126275479214,
+      "cycles": 15182249154,
+      "average_clock_mhz": 353.45335063891054,
+      "checked_bytes": 2147745792
+     },
+     "4": {
+      "passes": 47,
+      "runs": 745,
+      "busy_fraction": 0.9543059147423764,
+      "cycles": 15870039685,
+      "average_clock_mhz": 369.0036052531309,
+      "checked_bytes": 2147745792
+     },
+     "5": {
+      "passes": 47,
+      "runs": 750,
+      "busy_fraction": 0.9534642085815888,
+      "cycles": 15849663039,
+      "average_clock_mhz": 368.8551493668025,
+      "checked_bytes": 2147745792
+     }
+    }
+   }
+  },
+  "zcz-path1": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 173.4,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 4,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 174.5,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 83.2,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 31,
+     "mean": 201.79067741935486,
+     "min": 176.427,
+     "max": 215.842
+    },
+    "device_c": {
+     "count": 31,
+     "mean": 98.16129032258064,
+     "min": 95.0,
+     "max": 101.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 91.044,
+     "min": 90.002,
+     "max": 92.263
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 96.15124999999999,
+     "min": 95.01,
+     "max": 97.253
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 93.0,
+     "min": 92.0,
+     "max": 94.0
+    },
+    "engines": {
+     "0": {
+      "passes": 50,
+      "runs": 1143,
+      "busy_fraction": 0.9110022201090866,
+      "cycles": 13825706215,
+      "average_clock_mhz": 333.0535813549293,
+      "checked_bytes": 131072
+     },
+     "1": {
+      "passes": 30,
+      "runs": 673,
+      "busy_fraction": 0.9526484781213651,
+      "cycles": 16086224496,
+      "average_clock_mhz": 370.56778915470005,
+      "checked_bytes": 131072
+     },
+     "2": {
+      "passes": 29,
+      "runs": 652,
+      "busy_fraction": 0.9566121668274981,
+      "cycles": 15523967846,
+      "average_clock_mhz": 356.133684981383,
+      "checked_bytes": 131072
+     },
+     "3": {
+      "passes": 29,
+      "runs": 649,
+      "busy_fraction": 0.9520235540809922,
+      "cycles": 15421382504,
+      "average_clock_mhz": 355.4854542893406,
+      "checked_bytes": 131072
+     },
+     "4": {
+      "passes": 30,
+      "runs": 669,
+      "busy_fraction": 0.9517145540024283,
+      "cycles": 16069410095,
+      "average_clock_mhz": 370.54370749182056,
+      "checked_bytes": 131072
+     },
+     "5": {
+      "passes": 30,
+      "runs": 673,
+      "busy_fraction": 0.9531684213162642,
+      "cycles": 16079361971,
+      "average_clock_mhz": 370.2076471365685,
+      "checked_bytes": 131072
+     }
+    }
+   }
+  },
+  "m20-path3": {
+   "slice_rank": 28,
+   "planned": {
+    "kinds": [
+     "256",
+     "512"
+    ],
+    "engines": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "record": {
+    "256": {
+     "returncode": 0,
+     "wall_seconds": 135.0,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 1,
+     "timeout": null
+    },
+    "512": {
+     "returncode": 0,
+     "wall_seconds": 123.0,
+     "recording_ok": true,
+     "expected_match": true,
+     "engine": 0,
+     "timeout": null
+    }
+   },
+   "replay": {
+    "returncode": 0,
+    "wall_seconds": 86.6,
+    "check": "passed",
+    "error": null,
+    "power_w": {
+     "count": 30,
+     "mean": 183.46776666666665,
+     "min": 166.739,
+     "max": 192.902
+    },
+    "device_c": {
+     "count": 30,
+     "mean": 80.93333333333334,
+     "min": 76.0,
+     "max": 85.0
+    },
+    "idle_power_w": {
+     "count": 8,
+     "mean": 76.80225,
+     "min": 76.577,
+     "max": 77.105
+    },
+    "idle_after_w": {
+     "count": 8,
+     "mean": 84.15525,
+     "min": 83.509,
+     "max": 85.061
+    },
+    "idle_after_c": {
+     "count": 8,
+     "mean": 78.0,
+     "min": 77.0,
+     "max": 79.0
+    },
+    "engines": {
+     "0": {
+      "passes": 52,
+      "runs": 880,
+      "busy_fraction": 0.910100266569955,
+      "cycles": 13879429978,
+      "average_clock_mhz": 334.71375247339506,
+      "checked_bytes": 34078720
+     },
+     "1": {
+      "passes": 30,
+      "runs": 508,
+      "busy_fraction": 0.9481886810374497,
+      "cycles": 16062521368,
+      "average_clock_mhz": 371.8006287274335,
+      "checked_bytes": 34078720
+     },
+     "2": {
+      "passes": 29,
+      "runs": 493,
+      "busy_fraction": 0.950571678972358,
+      "cycles": 15453644786,
+      "average_clock_mhz": 356.8101685153381,
+      "checked_bytes": 34078720
+     },
+     "3": {
+      "passes": 30,
+      "runs": 495,
+      "busy_fraction": 0.951955784107637,
+      "cycles": 15494022962,
+      "average_clock_mhz": 357.2223196954201,
+      "checked_bytes": 34078720
+     },
+     "4": {
+      "passes": 30,
+      "runs": 508,
+      "busy_fraction": 0.9521358058300384,
+      "cycles": 16135354143,
+      "average_clock_mhz": 371.93818929327847,
+      "checked_bytes": 34078720
+     },
+     "5": {
+      "passes": 31,
+      "runs": 512,
+      "busy_fraction": 0.9519562074809625,
+      "cycles": 16138223145,
+      "average_clock_mhz": 372.0745062699063,
+      "checked_bytes": 34078720
+     }
+    }
+   }
+  }
+ }
+}

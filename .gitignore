@@ -1,0 +1,24 @@
+# Results and builds made on the evaluator's machines
+/results/
+gpu/cutensor/build/
+__pycache__/
+*.pyc
+
+# Kernel module build products (make in drivers/, board/README.md)
+drivers/**/*.ko
+drivers/**/*.o
+drivers/**/*.mod
+drivers/**/*.mod.c
+drivers/**/*.cmd
+drivers/**/.*.cmd
+drivers/**/modules.order
+drivers/**/Module.symvers
+drivers/**/.tmp_versions/
+drivers/ami/api/build/
+drivers/ami/app/build/
+
+# The MMIO helper's library is shipped; nothing else under tflux/ is built locally.
+
+# Python environments made by the README
+/.venv/
+/.gpu-env/

@@ -1,0 +1,310 @@
+{
+ "python": "3.10.22",
+ "modules": [
+  {
+   "module": "tflux.io.serialize",
+   "file": "tflux/io/serialize.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "cb501ccde8e4a1097d872199240301a4c0eb086ae0d096e12fa2453e3af0b485"
+  },
+  {
+   "module": "tflux.runner.ablation_large",
+   "file": "tflux/runner/ablation_large.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "fd3d4be787eb3c8915d5ef20a628ca53cdc0eb608b6217eac54962a57e4e529b"
+  },
+  {
+   "module": "tflux.runner.ablation",
+   "file": "tflux/runner/ablation.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "d0d6755d1fc0abbb197b02dba80f3a5a54cfb7907c092c2c3d43c2cafe2583dd"
+  },
+  {
+   "module": "tflux.runner.reset",
+   "file": "tflux/runner/reset.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "b8c3eee7415818cc603a8b32f031e8e982bebf50f4115e42a35b4e6cff2bb64d"
+  },
+  {
+   "module": "tflux.runner.replay",
+   "file": "tflux/runner/replay.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "8776fc4e1c183c7c395c81d83a793569475247481158dcff9443dd91c0641950"
+  },
+  {
+   "module": "tflux.runner.slices",
+   "file": "tflux/runner/slices.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "ade6a8a65de97a3defaa73a2d883d3956488581d969c975eac68dbea00e820c4"
+  },
+  {
+   "module": "tflux.runner.lease",
+   "file": "tflux/runner/lease.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "9d8d03e3da1acb90baf47fa59d2415508fe88ef61b738710aab55dc63c2845bb"
+  },
+  {
+   "module": "tflux.runner.record",
+   "file": "tflux/runner/record.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "9031de56b21096181a445ee3eade2c930fe0238df88de0655095b39154bcebc2"
+  },
+  {
+   "module": "tflux.runner.split",
+   "file": "tflux/runner/split.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "2c0fe140d615ad0325a28b5d63b23a7ad689d1c3bebcd500f9f9e86c3177dcff"
+  },
+  {
+   "module": "tflux.device.sensors",
+   "file": "tflux/device/sensors.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "58d376cc08ccf92f76d902408b34db5dc226e0e60f0408d36e8a38e1cbb9d003"
+  },
+  {
+   "module": "tflux.io.package",
+   "file": "tflux/io/package.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "e647a7e9eed1921fccad2174a24df33863bd2ccaa96028267d120c79d05147e5"
+  },
+  {
+   "module": "tflux.ablation.points",
+   "file": "tflux/ablation/points.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "8670318612ebfae6d24c984b12c882fa93fad2e9a1367abd9006ceacaf2e2f83"
+  },
+  {
+   "module": "tflux.ablation.common",
+   "file": "tflux/ablation/common.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "bdb703b95039c7372a1b9a8cf4ed39a7884d316aa537e50f41ef570e965fa009"
+  },
+  {
+   "module": "tflux.ablation.prepare",
+   "file": "tflux/ablation/prepare.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "7b44ec53899a35160213ccdc3921f7e99123b8c7c4fa4306f95f5706c0b6eaa1"
+  },
+  {
+   "module": "tflux.ablation.reference",
+   "file": "tflux/ablation/reference.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "cddf0a11633eb6bc7001baf7d395461350d820579e6f419b4e46334988797fb0"
+  },
+  {
+   "module": "tflux.ablation.runtime",
+   "file": "tflux/ablation/runtime.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "d706086b553b4cf75c93a3dd82559dcea4e01c5c34de886cf438a8a167bdf8f5"
+  },
+  {
+   "module": "tflux.ablation.variants",
+   "file": "tflux/ablation/variants.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "1e4f54a2bb87937ea6567b58ff0f4c718b5eb183214a31b70832d31c4da1b74d"
+  },
+  {
+   "module": "tflux.compiler.gate_address",
+   "file": "tflux/compiler/gate_address.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "8e2f0416a69a26df90a6d5ffa20bbe5a0d22b27cb8e4c3278886b05f61ca33ae"
+  },
+  {
+   "module": "tflux.compiler.gate_handoff",
+   "file": "tflux/compiler/gate_handoff.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "ae5678a8e09496125f492ab73634923ad2d6fe395dddf7276dd0fe63637b5bfa"
+  },
+  {
+   "module": "tflux.compiler.gate_hbm",
+   "file": "tflux/compiler/gate_hbm.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "5afd9f514264516d5c5cba355415ac3b1881b0e696283e8fe80fa5c092ddecd7"
+  },
+  {
+   "module": "tflux.compiler.gate_k2",
+   "file": "tflux/compiler/gate_k2.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "51617bb37a1eec38331654952e8a73f2631a739554adfae3a03ea068df03d47a"
+  },
+  {
+   "module": "tflux.compiler.gate_layout",
+   "file": "tflux/compiler/gate_layout.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "f1e89eae883eefab1dcb34f88fa0b2826ddab0dc917ed54e34456c71ae001f16"
+  },
+  {
+   "module": "tflux.compiler.gate_overlap",
+   "file": "tflux/compiler/gate_overlap.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "8903b33ab2aa40e9631dc1df62919ee89e93c322db29d89803d5f5c157bfebb9"
+  },
+  {
+   "module": "tflux.compiler.gate_path",
+   "file": "tflux/compiler/gate_path.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "6c775410cd48af601479b18bbc046362ee21f564f8c5ef5d522e35144b9b8219"
+  },
+  {
+   "module": "tflux.compiler.gate_program",
+   "file": "tflux/compiler/gate_program.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "7ff75b779de677a3b73471aa39ec377c31901b109c63465cd669565695e8acbd"
+  },
+  {
+   "module": "tflux.compiler.gate_reuse",
+   "file": "tflux/compiler/gate_reuse.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "10ec8b9d88938d848c57a7f0b81ce95803e225f6d1fdc11f96d41f3f340f2fef"
+  },
+  {
+   "module": "tflux.compiler.gate_schedule",
+   "file": "tflux/compiler/gate_schedule.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "5e550620561e6df63b59ca89def171f4ef582b53830b27041aad22913a5ecf35"
+  },
+  {
+   "module": "tflux.compiler.host_contract",
+   "file": "tflux/compiler/host_contract.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "f7d200b4738d733525612bb5a7f44107be58fb80bb553c10e0aa4b727fdd3422"
+  },
+  {
+   "module": "tflux.compiler.host_options",
+   "file": "tflux/compiler/host_options.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "44fae1788aed639ac7c4bd9ba8c7016fd3aa3d114d83146a4ba151a6f52bc226"
+  },
+  {
+   "module": "tflux.compiler.program_templates",
+   "file": "tflux/compiler/program_templates.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "27326c3514ba2f948fe1909cdcddd7aa48c412bc742ff63e90f72ce9cc4d9b15"
+  },
+  {
+   "module": "tflux.compiler.schedule_cache",
+   "file": "tflux/compiler/schedule_cache.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "e987fb7cb132616c187c4416aa6adcd4c5ed8f91c0ecd81b108e064be8f865c5"
+  },
+  {
+   "module": "tflux.compiler.sector_batches",
+   "file": "tflux/compiler/sector_batches.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "b021bd1be5a518f0324fc07a18dab355dd1b776fb0dfcc30e55d599388dc4a96"
+  },
+  {
+   "module": "tflux.compiler.tensor_cache",
+   "file": "tflux/compiler/tensor_cache.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "dfdc95449cd26293f5d2fb15f95b129fb95ebe71ccc66f9d5fe682c416816a21"
+  },
+  {
+   "module": "tflux.device.address",
+   "file": "tflux/device/address.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "a41e3f277340ec6b7be9b507dd67351a86087793a3ac1d8574637d107a82d7c4"
+  },
+  {
+   "module": "tflux.device.bundle",
+   "file": "tflux/device/bundle.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "de6aaaf907933e8cd28e0f8e0594ca9f361937636516552c9836c50343f2917f"
+  },
+  {
+   "module": "tflux.device.card",
+   "file": "tflux/device/card.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "06831e5a645b4d0b48d22eb49110e876ada826ed589cab9f415b487c59918157"
+  },
+  {
+   "module": "tflux.device.engine",
+   "file": "tflux/device/engine.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "1c631e2fb58b26ac2351b03e2a6a2b8fa340b2a693e773eebac4d7aead988801"
+  },
+  {
+   "module": "tflux.device.executor",
+   "file": "tflux/device/executor.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "edc7fc439d2633e1908aa89ad32dd1714a1f56cba49f301261dea4b936ca5119"
+  },
+  {
+   "module": "tflux.device.mock",
+   "file": "tflux/device/mock.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "e23127ab873ee9ea654b98decdde80e64979a29db0bcb4d6a84e381fdd2e20c4"
+  },
+  {
+   "module": "tflux.device.program_store",
+   "file": "tflux/device/program_store.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "83b507632f76ba4e5c122359f779d4936373566466c597adb9adeeda421ec0af"
+  },
+  {
+   "module": "tflux.runner.check",
+   "file": "tflux/runner/check.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "a570a84ce338ceecc5f093fa57b4bc77ec847d67d9914ffb54735f13ee42fe94"
+  },
+  {
+   "module": "tflux.device.slash",
+   "file": "tflux/device/slash.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "c9a57e372cbd6c69dcf8a4c25c1bed7e77cde7b9bb64cb10629b5392a2a51482"
+  },
+  {
+   "module": "tflux.device.tail",
+   "file": "tflux/device/tail.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "35aadc4c05e87a6dc25b61f60f3c59fa134826f6d8d23c5c725f57e3018e3125"
+  },
+  {
+   "module": "tflux.ir.region_plan",
+   "file": "tflux/ir/region_plan.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "4cb83dae285c7fa3c75c4e5d45e9967f84b37a986b0718fb4a641f244525057f"
+  },
+  {
+   "module": "tflux.planner.mats",
+   "file": "tflux/planner/mats.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "a3486087a54efd7d497fe0d3cd17af99502bb5c5790cf3feb662b3487fafb00b"
+  },
+  {
+   "module": "tflux.runtime.pipeline",
+   "file": "tflux/runtime/pipeline.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "0621fa44cd27e9a686e0082b7e3076a02806b283f99d9a2aa79137417f417782"
+  },
+  {
+   "module": "tflux.reference.gate_order",
+   "file": "tflux/reference/gate_order.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "c393188bd5fd5534dc39d2e4f276f042ee7b3dffea86b70761fb4a2d580542a3"
+  },
+  {
+   "module": "tflux.reference.gate_order_fast",
+   "file": "tflux/reference/gate_order_fast.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "c85b8b3de03e3e17e4f8a2250c8703cced54be34a9c40870461615a837ffe3b3"
+  },
+  {
+   "module": "tflux.reference.region_executor",
+   "file": "tflux/reference/region_executor.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "405da5f5f1d3f1005db4625f79524405b01d5ee81badbae3a4d0b8aff87e3109"
+  },
+  {
+   "module": "tflux.hbm.check_path",
+   "file": "tflux/hbm/check_path.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "19d60f65f50a2408b8632a3fb4dca4e2f052bd3f6c4cdb4564bc5e3ada1164b2"
+  },
+  {
+   "module": "tflux.hbm.cosim_card",
+   "file": "tflux/hbm/cosim_card.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "7ef2c2f429da54caa5bd84d72e96589322b781524fa129469f997251c2d5cda2"
+  },
+  {
+   "module": "tflux.hbm.path_hbm",
+   "file": "tflux/hbm/path_hbm.cpython-310-x86_64-linux-gnu.so",
+   "sha256": "411411bfe2b26a2c210c8b57cbc03e1dec06633d02b6a22ca2e4c5b041058421"
+  },
+  {
+   "module": "tflux",
+   "file": "tflux/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "module": "tflux.compiler",
+   "file": "tflux/compiler/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "module": "tflux.device",
+   "file": "tflux/device/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "module": "tflux.ir",
+   "file": "tflux/ir/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "module": "tflux.planner",
+   "file": "tflux/planner/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "module": "tflux.runtime",
+   "file": "tflux/runtime/__init__.py",
+   "sha256": "e73883ae227956413b308276878bd16aaf027f8de4936bdd37a6c912941dab5a"
+  },
+  {
+   "module": "tflux.reference",
+   "file": "tflux/reference/__init__.py",
+   "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+  },
+  {
+   "library": "tflux/device/lib/libmmio.so",
+   "loaded_by": "tflux.device.slash",
+   "sha256": "7135f345c096f0794ecc89204178d5454ca13aaf104d2355028ae4f2b04ae00d"
+  },
+  {
+   "library": "tflux/reference/lib/libgate_order_fast.so",
+   "loaded_by": "tflux.reference.gate_order_fast",
+   "sha256": "3df851e23cc2f6bfe02d09b9b677445d78bf21eb0243c386d00c15b75656f53a"
+  }
+ ]
+}

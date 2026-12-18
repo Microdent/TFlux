@@ -1,0 +1,14 @@
+path,system,software,slice_rank,engines,flops_share,speedup,energy_reduction
+m20-path1,rtx3090,cutensornet,30,,0.0537625,8.98013,5.20629
+m20-path1,a100,cutensornet,31,,0.034329,19.8066,16.1235
+m20-path1,rtx_pro_6000,cutensornet,32,,0.0301917,28.9249,13.9771
+m20-path1,TFlux,,28,6,1,1,1
+m20-path1,TFlux,,30,6,0.0537625,16.384,16.4433
+m20-path1,TFlux,,31,1,0.034329,5.75742,12.0179
+zcz-path1,rtx3090,cutensornet,30,,0.0147589,33.4122,19.9352
+zcz-path1,a100,cutensornet,31,,0.00342389,169.56,143.577
+zcz-path1,rtx_pro_6000,cutensornet,32,,0.00132836,693.932,344.546
+zcz-path1,TFlux,,28,6,1,1,1
+zcz-path1,TFlux,,30,6,0.0147589,61.5336,65.6105
+zcz-path1,TFlux,,31,3,0.00342389,148.914,236.125
+zcz-path1,TFlux,,32,1,0.00132836,159.503,337.872

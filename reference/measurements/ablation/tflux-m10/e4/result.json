@@ -1,0 +1,25 @@
+{
+ "regions": [
+  {
+   "iteration": 0,
+   "region": "s121",
+   "sector": 0,
+   "wall_cycles": 12527175,
+   "useful_macs": 3112173568
+  },
+  {
+   "iteration": 0,
+   "region": "s142",
+   "sector": 0,
+   "wall_cycles": 6084610,
+   "useful_macs": 1476395008
+  },
+  {
+   "iteration": 0,
+   "region": "s155",
+   "sector": 0,
+   "wall_cycles": 142454,
+   "useful_macs": 25690112
+  }
+ ]
+}

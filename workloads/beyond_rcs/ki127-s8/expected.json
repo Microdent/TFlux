@@ -1,0 +1,32 @@
+{
+ "path": "ki127-s8",
+ "plan_sha256": "25707e6ac4a35944a81b3eeb7aefbf3a2e8ce1c6723b345d42d2d7dd60b7ce76",
+ "source": "bit-exact software model of the engines (FP32, the engines' order of operations)",
+ "sector_values": [
+  {
+   "sector": 0,
+   "real": -2.1048235794296488e-05,
+   "imag": 2.8437409127946012e-05
+  },
+  {
+   "sector": 1,
+   "real": -1.542138124932535e-05,
+   "imag": -9.964570381271187e-06
+  },
+  {
+   "sector": 2,
+   "real": -1.4713667951582465e-05,
+   "imag": -8.744035767449532e-06
+  },
+  {
+   "sector": 3,
+   "real": 4.044047273055185e-06,
+   "imag": -7.908419320301618e-06
+  },
+  {
+   "sector": 4,
+   "real": -1.3678687537321821e-05,
+   "imag": -1.1091352462244686e-05
+  }
+ ]
+}

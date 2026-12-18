@@ -1,0 +1,32 @@
+{
+ "path": "zcz-path1",
+ "plan_sha256": "ecd4ac16215d34819a21a8e62bfc6a326ddcd7270d10fb541bb481284b9f48f1",
+ "source": "bit-exact software model of the engines (FP32, the engines' order of operations)",
+ "sector_values": [
+  {
+   "sector": 0,
+   "real": 1.5941159033350167e-18,
+   "imag": 1.4355639397735954e-19
+  },
+  {
+   "sector": 1,
+   "real": 4.4360052229751425e-19,
+   "imag": 7.69007326517646e-19
+  },
+  {
+   "sector": 2,
+   "real": -8.041458555413221e-19,
+   "imag": -7.065208622744715e-19
+  },
+  {
+   "sector": 3,
+   "real": -1.0276290156463184e-18,
+   "imag": -1.8345968495461534e-18
+  },
+  {
+   "sector": 4,
+   "real": -8.395512537101231e-19,
+   "imag": -2.7533037561072547e-19
+  }
+ ]
+}

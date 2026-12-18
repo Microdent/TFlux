@@ -1,0 +1,172 @@
+{
+ "paths": {
+  "m10-path1": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 36963535360,
+   "n_regions": 3,
+   "plan_sha256": "13eaa47eb6a602b91ca3cb1e8411a76882e74ab2dda59e3f9645c6597d0e79d3"
+  },
+  "m12-path1": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 457723191168,
+   "n_regions": 7,
+   "plan_sha256": "8e7b88d9997960faa5facbc458f82c1e15485834d7b515afc200cb63d7a18acc"
+  },
+  "m20-path1": {
+   "circuit": "m20",
+   "slice_rank": 28,
+   "n_slices": 2147483648,
+   "flops_per_slice": 373480114336,
+   "n_regions": 18,
+   "plan_sha256": "08f638941921ab0eee34ea59eb76d05cedb257e5d3a2cc20558483fa36f0639e"
+  },
+  "zcz-path1": {
+   "circuit": "zcz",
+   "slice_rank": 28,
+   "n_slices": 576460752303423488,
+   "flops_per_slice": 974885815744,
+   "n_regions": 23,
+   "plan_sha256": "ecd4ac16215d34819a21a8e62bfc6a326ddcd7270d10fb541bb481284b9f48f1"
+  },
+  "m10-path2": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 31930716160,
+   "n_regions": 5,
+   "plan_sha256": "94a1c1b41907ed055bfc3fdd65024e3188d234ec38f4eff11efc502e2dc96e09"
+  },
+  "m10-path3": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 34810191360,
+   "n_regions": 5,
+   "plan_sha256": "6b4cd1d0188ec1809f121ac4b35a257100c09f9893656d692b8a2a53d8515314"
+  },
+  "m10-path4": {
+   "circuit": "m10",
+   "slice_rank": 26,
+   "n_slices": 2,
+   "flops_per_slice": 33416245760,
+   "n_regions": 3,
+   "plan_sha256": "c75cbdb08d190f23fcb64f144f45034bf3014c4683f52b27d434ec44b049bb27"
+  },
+  "m10-path5": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 37522123392,
+   "n_regions": 5,
+   "plan_sha256": "076b884e388ba0b6060fddcdf46f612d731d4234fd8c932a5919f441c303e44e"
+  },
+  "m10-path6": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 30976686592,
+   "n_regions": 3,
+   "plan_sha256": "8c83a7b94fc2b78169dbd881da00bddbb07fadb59a14426e0265096a74a4cf21"
+  },
+  "m10-path7": {
+   "circuit": "m10",
+   "slice_rank": 25,
+   "n_slices": 2,
+   "flops_per_slice": 37772460544,
+   "n_regions": 6,
+   "plan_sha256": "e315a734d028fe6d8066369a5a4e11275bdfa96b692eea8aa76f2854fde66a6f"
+  },
+  "m10-path8": {
+   "circuit": "m10",
+   "slice_rank": 26,
+   "n_slices": 2,
+   "flops_per_slice": 31214022272,
+   "n_regions": 3,
+   "plan_sha256": "133f16433ad2dca07ed55438f54526869a92de26fd2ba89a067b729cbda00452"
+  },
+  "m10-path9": {
+   "circuit": "m10",
+   "slice_rank": 27,
+   "n_slices": 32,
+   "flops_per_slice": 49104692928,
+   "n_regions": 6,
+   "plan_sha256": "f12ba1bca703c481843e4ec241db2d6512f86834f6044e53f6fdbcdc7be3cb61"
+  },
+  "m12-path2": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 512,
+   "flops_per_slice": 312991469696,
+   "n_regions": 10,
+   "plan_sha256": "f6df644eec5ee06ca96350ae7fce7c761934a0d5578fa3e530df2e62cb464462"
+  },
+  "m12-path3": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 507769878272,
+   "n_regions": 8,
+   "plan_sha256": "5119200f86dc3325ef3ee5a10afcf4650123c0137de69b16d8be98236568c67b"
+  },
+  "m12-path4": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 565852246464,
+   "n_regions": 10,
+   "plan_sha256": "5895d3196cc8279cf33f3abdf28c0944b7b3d7161a2464a1ab15300e8c7ee62b"
+  },
+  "m12-path5": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 555062190080,
+   "n_regions": 6,
+   "plan_sha256": "7f3a3f3a354a1dafade48730139737675a7d990f13af9534545ddc81cba20451"
+  },
+  "m12-path6": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 800321788736,
+   "n_regions": 9,
+   "plan_sha256": "6218a1a7538568ff875a6bcd7c0755f2ca72608d73880576cf976479637dade0"
+  },
+  "m12-path7": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 256,
+   "flops_per_slice": 537556992000,
+   "n_regions": 8,
+   "plan_sha256": "5a60965ca460047863806b50aeacab024a84cab159dd3f2febf8f69f1d25eaf0"
+  },
+  "m12-path8": {
+   "circuit": "m12",
+   "slice_rank": 28,
+   "n_slices": 512,
+   "flops_per_slice": 392839882112,
+   "n_regions": 10,
+   "plan_sha256": "8434735d864435e6c4facebb0368cb0445477192a5b4df659e538386d8830a2d"
+  },
+  "m20-path2": {
+   "circuit": "m20",
+   "slice_rank": 28,
+   "n_slices": 4294967296,
+   "flops_per_slice": 560543305728,
+   "n_regions": 16,
+   "plan_sha256": "035ab43ae69844186560393dfab4cbe0ee33dda846ec89df7fe0f3ee5043c8dc"
+  },
+  "m20-path3": {
+   "circuit": "m20",
+   "slice_rank": 28,
+   "n_slices": 2147483648,
+   "flops_per_slice": 950983318912,
+   "n_regions": 17,
+   "plan_sha256": "c8a81354d28a3a5bfe4debdec3f18cc32ccb227cf404cd115acd7885aae5f7f3"
+  }
+ }
+}

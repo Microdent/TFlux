@@ -1,0 +1,543 @@
+{
+ "regions": [
+  {
+   "iteration": 0,
+   "region": "s132",
+   "sector": 0,
+   "wall_cycles": 523024,
+   "useful_macs": 33554432
+  },
+  {
+   "iteration": 0,
+   "region": "s133",
+   "sector": 0,
+   "wall_cycles": 2462724,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s134",
+   "sector": 0,
+   "wall_cycles": 3948733,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s135",
+   "sector": 0,
+   "wall_cycles": 3948684,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s136",
+   "sector": 0,
+   "wall_cycles": 3948750,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s137",
+   "sector": 0,
+   "wall_cycles": 3949845,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s138",
+   "sector": 0,
+   "wall_cycles": 5916072,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s139",
+   "sector": 0,
+   "wall_cycles": 7896928,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s140",
+   "sector": 0,
+   "wall_cycles": 7896930,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s141",
+   "sector": 0,
+   "wall_cycles": 7896994,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s142",
+   "sector": 0,
+   "wall_cycles": 4948881,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s143",
+   "sector": 0,
+   "wall_cycles": 1997370,
+   "useful_macs": 33554432
+  },
+  {
+   "iteration": 0,
+   "region": "s144",
+   "sector": 0,
+   "wall_cycles": 1506426,
+   "useful_macs": 16777216
+  },
+  {
+   "iteration": 0,
+   "region": "s145",
+   "sector": 0,
+   "wall_cycles": 1506313,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s146",
+   "sector": 0,
+   "wall_cycles": 1997449,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s147",
+   "sector": 0,
+   "wall_cycles": 4948883,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s148",
+   "sector": 0,
+   "wall_cycles": 7913464,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s149",
+   "sector": 0,
+   "wall_cycles": 8413052,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s150",
+   "sector": 0,
+   "wall_cycles": 16957969,
+   "useful_macs": 4294967296
+  },
+  {
+   "iteration": 0,
+   "region": "s151",
+   "sector": 0,
+   "wall_cycles": 39397146,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s152",
+   "sector": 0,
+   "wall_cycles": 63176064,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s153",
+   "sector": 0,
+   "wall_cycles": 63176509,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s154",
+   "sector": 0,
+   "wall_cycles": 63176563,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s155",
+   "sector": 0,
+   "wall_cycles": 63175588,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s156",
+   "sector": 0,
+   "wall_cycles": 63208083,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s157",
+   "sector": 0,
+   "wall_cycles": 63175574,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s158",
+   "sector": 0,
+   "wall_cycles": 63175258,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s159",
+   "sector": 0,
+   "wall_cycles": 63175117,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s160",
+   "sector": 0,
+   "wall_cycles": 63175104,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s161",
+   "sector": 0,
+   "wall_cycles": 63174324,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s162",
+   "sector": 0,
+   "wall_cycles": 63175286,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s163",
+   "sector": 0,
+   "wall_cycles": 63175058,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s164",
+   "sector": 0,
+   "wall_cycles": 63175226,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s165",
+   "sector": 0,
+   "wall_cycles": 63174617,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s166",
+   "sector": 0,
+   "wall_cycles": 67318609,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s167",
+   "sector": 0,
+   "wall_cycles": 63175481,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s168",
+   "sector": 0,
+   "wall_cycles": 63174898,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s169",
+   "sector": 0,
+   "wall_cycles": 63174937,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s170",
+   "sector": 0,
+   "wall_cycles": 63174803,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s171",
+   "sector": 0,
+   "wall_cycles": 67368397,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s172",
+   "sector": 0,
+   "wall_cycles": 63209340,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s173",
+   "sector": 0,
+   "wall_cycles": 67321753,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s174",
+   "sector": 0,
+   "wall_cycles": 63177182,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s175",
+   "sector": 0,
+   "wall_cycles": 63177572,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s176",
+   "sector": 0,
+   "wall_cycles": 63176907,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s177",
+   "sector": 0,
+   "wall_cycles": 63176885,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s178",
+   "sector": 0,
+   "wall_cycles": 63178021,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s179",
+   "sector": 0,
+   "wall_cycles": 63177645,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s180",
+   "sector": 0,
+   "wall_cycles": 67356475,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s181",
+   "sector": 0,
+   "wall_cycles": 63178813,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s182",
+   "sector": 0,
+   "wall_cycles": 63177482,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s183",
+   "sector": 0,
+   "wall_cycles": 63178052,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s184",
+   "sector": 0,
+   "wall_cycles": 63176987,
+   "useful_macs": 1073741824
+  },
+  {
+   "iteration": 0,
+   "region": "s185",
+   "sector": 0,
+   "wall_cycles": 47637315,
+   "useful_macs": 2147483648
+  },
+  {
+   "iteration": 0,
+   "region": "s186",
+   "sector": 0,
+   "wall_cycles": 33658088,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s187",
+   "sector": 0,
+   "wall_cycles": 35740647,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s188",
+   "sector": 0,
+   "wall_cycles": 23730711,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s189",
+   "sector": 0,
+   "wall_cycles": 15857822,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s190",
+   "sector": 0,
+   "wall_cycles": 15857829,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s191",
+   "sector": 0,
+   "wall_cycles": 15857753,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s192",
+   "sector": 0,
+   "wall_cycles": 15857765,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s193",
+   "sector": 0,
+   "wall_cycles": 15857955,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s194",
+   "sector": 0,
+   "wall_cycles": 15857700,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s195",
+   "sector": 0,
+   "wall_cycles": 15857642,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s196",
+   "sector": 0,
+   "wall_cycles": 9984540,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s197",
+   "sector": 0,
+   "wall_cycles": 159846,
+   "useful_macs": 33554432
+  },
+  {
+   "iteration": 0,
+   "region": "s198",
+   "sector": 0,
+   "wall_cycles": 277329,
+   "useful_macs": 33554432
+  },
+  {
+   "iteration": 0,
+   "region": "s199",
+   "sector": 0,
+   "wall_cycles": 2214840,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s200",
+   "sector": 0,
+   "wall_cycles": 3948795,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s201",
+   "sector": 0,
+   "wall_cycles": 3948901,
+   "useful_macs": 536870912
+  },
+  {
+   "iteration": 0,
+   "region": "s202",
+   "sector": 0,
+   "wall_cycles": 3948710,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s203",
+   "sector": 0,
+   "wall_cycles": 3948887,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s204",
+   "sector": 0,
+   "wall_cycles": 3948740,
+   "useful_macs": 67108864
+  },
+  {
+   "iteration": 0,
+   "region": "s205",
+   "sector": 0,
+   "wall_cycles": 3948731,
+   "useful_macs": 134217728
+  },
+  {
+   "iteration": 0,
+   "region": "s206",
+   "sector": 0,
+   "wall_cycles": 3948803,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s207",
+   "sector": 0,
+   "wall_cycles": 3948763,
+   "useful_macs": 268435456
+  },
+  {
+   "iteration": 0,
+   "region": "s208",
+   "sector": 0,
+   "wall_cycles": 3978308,
+   "useful_macs": 268435456
+  }
+ ]
+}

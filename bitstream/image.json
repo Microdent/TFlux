@@ -1,0 +1,810 @@
+{
+ "name": "tflux-v80",
+ "part": "xcv80-lsva4737-2MHP-e-S",
+ "window_bytes": 4096,
+ "control_base": 2207613190144,
+ "kind": "engines",
+ "engines": [
+  {
+   "index": 0,
+   "window": 0,
+   "banks": 128,
+   "rows": 4096,
+   "ports": 8,
+   "mhz": 340
+  },
+  {
+   "index": 1,
+   "window": 4096,
+   "banks": 64,
+   "rows": 8192,
+   "ports": 4,
+   "mhz": 375
+  },
+  {
+   "index": 2,
+   "window": 8192,
+   "banks": 64,
+   "rows": 8192,
+   "ports": 4,
+   "mhz": 360
+  },
+  {
+   "index": 3,
+   "window": 12288,
+   "banks": 64,
+   "rows": 8192,
+   "ports": 4,
+   "mhz": 360
+  },
+  {
+   "index": 4,
+   "window": 16384,
+   "banks": 64,
+   "rows": 8192,
+   "ports": 4,
+   "mhz": 375
+  },
+  {
+   "index": 5,
+   "window": 20480,
+   "banks": 64,
+   "rows": 8192,
+   "ports": 4,
+   "mhz": 375
+  }
+ ],
+ "tail": {
+  "window": 24576,
+  "mhz": 360
+ },
+ "platform": {
+  "validated": true,
+  "part": "xcv80-lsva4737-2MHP-e-S",
+  "engines": 6,
+  "core_frequency_mhz": 340,
+  "axi_frequency_mhz": 200,
+  "hbm_controller_channels": 16,
+  "hbm_start_channel": 0,
+  "hbm_ports_per_engine": [
+   8,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "hbm_port_slots_per_engine": [
+   1,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "engine_sizes": "128:12:w:i,64:13:w:i@375,64:13:w:i@360,64:13:w:i@360,64:13:w:i@375,64:13:w:i@375",
+  "read_burst": 64,
+  "write_burst": 64,
+  "axi_pipeline_stages": 3,
+  "core_axi_slice": 1,
+  "noc_profile": "engine0_vnoc",
+  "axi_cdc": "xpm",
+  "axi_transport": "laguna",
+  "axi_slr_crossings": [
+   0,
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "hbm_port_layout": "interleaved",
+  "hbm_slot_indices": [
+   [
+    0,
+    1,
+    32,
+    33,
+    16,
+    17,
+    48,
+    49
+   ],
+   [
+    8,
+    40,
+    24,
+    56
+   ],
+   [
+    4,
+    36,
+    20,
+    52
+   ],
+   [
+    12,
+    44,
+    28,
+    60
+   ],
+   [
+    2,
+    34,
+    18,
+    50
+   ],
+   [
+    10,
+    42,
+    26,
+    58
+   ]
+  ],
+  "hbm_extents": "pool+partner+capacity",
+  "hbm_extent_map": [
+   [
+    0,
+    0,
+    1,
+    278099132416,
+    134217728
+   ],
+   [
+    0,
+    1,
+    1,
+    278233350144,
+    134217728
+   ],
+   [
+    0,
+    2,
+    1,
+    278367567872,
+    134217728
+   ],
+   [
+    0,
+    3,
+    1,
+    278501785600,
+    134217728
+   ],
+   [
+    0,
+    4,
+    1,
+    278636003328,
+    134217728
+   ],
+   [
+    0,
+    5,
+    1,
+    278770221056,
+    134217728
+   ],
+   [
+    0,
+    6,
+    1,
+    278904438784,
+    134217728
+   ],
+   [
+    0,
+    7,
+    1,
+    279038656512,
+    134217728
+   ],
+   [
+    0,
+    0,
+    2,
+    279172874240,
+    536870912
+   ],
+   [
+    0,
+    1,
+    2,
+    279709745152,
+    536870912
+   ],
+   [
+    0,
+    2,
+    2,
+    296352743424,
+    536870912
+   ],
+   [
+    0,
+    3,
+    2,
+    296889614336,
+    536870912
+   ],
+   [
+    0,
+    4,
+    2,
+    287762808832,
+    536870912
+   ],
+   [
+    0,
+    5,
+    2,
+    288299679744,
+    536870912
+   ],
+   [
+    0,
+    6,
+    2,
+    304942678016,
+    536870912
+   ],
+   [
+    0,
+    7,
+    2,
+    305479548928,
+    536870912
+   ],
+   [
+    1,
+    0,
+    1,
+    295279001600,
+    268435456
+   ],
+   [
+    1,
+    1,
+    1,
+    295547437056,
+    268435456
+   ],
+   [
+    1,
+    2,
+    1,
+    295815872512,
+    268435456
+   ],
+   [
+    1,
+    3,
+    1,
+    296084307968,
+    268435456
+   ],
+   [
+    2,
+    0,
+    1,
+    286689067008,
+    268435456
+   ],
+   [
+    2,
+    1,
+    1,
+    286957502464,
+    268435456
+   ],
+   [
+    2,
+    2,
+    1,
+    287225937920,
+    268435456
+   ],
+   [
+    2,
+    3,
+    1,
+    287494373376,
+    268435456
+   ],
+   [
+    3,
+    0,
+    1,
+    303868936192,
+    268435456
+   ],
+   [
+    3,
+    1,
+    1,
+    304137371648,
+    268435456
+   ],
+   [
+    3,
+    2,
+    1,
+    304405807104,
+    268435456
+   ],
+   [
+    3,
+    3,
+    1,
+    304674242560,
+    268435456
+   ],
+   [
+    4,
+    0,
+    1,
+    282394099712,
+    268435456
+   ],
+   [
+    4,
+    1,
+    1,
+    282662535168,
+    268435456
+   ],
+   [
+    4,
+    2,
+    1,
+    282930970624,
+    268435456
+   ],
+   [
+    4,
+    3,
+    1,
+    283199406080,
+    268435456
+   ],
+   [
+    5,
+    0,
+    1,
+    299573968896,
+    268435456
+   ],
+   [
+    5,
+    1,
+    1,
+    299842404352,
+    268435456
+   ],
+   [
+    5,
+    2,
+    1,
+    300110839808,
+    268435456
+   ],
+   [
+    5,
+    3,
+    1,
+    300379275264,
+    268435456
+   ],
+   [
+    0,
+    0,
+    3,
+    277025390592,
+    1073741824
+   ],
+   [
+    0,
+    1,
+    3,
+    294205259776,
+    1073741824
+   ],
+   [
+    0,
+    2,
+    3,
+    285615325184,
+    1073741824
+   ],
+   [
+    0,
+    3,
+    3,
+    302795194368,
+    1073741824
+   ],
+   [
+    0,
+    4,
+    3,
+    281320357888,
+    1073741824
+   ],
+   [
+    0,
+    5,
+    3,
+    298500227072,
+    1073741824
+   ],
+   [
+    0,
+    6,
+    3,
+    289910292480,
+    1073741824
+   ],
+   [
+    0,
+    7,
+    3,
+    307090161664,
+    1073741824
+   ],
+   [
+    4,
+    0,
+    2,
+    277025390592,
+    1073741824
+   ],
+   [
+    4,
+    1,
+    2,
+    294205259776,
+    1073741824
+   ],
+   [
+    4,
+    2,
+    2,
+    285615325184,
+    1073741824
+   ],
+   [
+    4,
+    3,
+    2,
+    302795194368,
+    1073741824
+   ],
+   [
+    5,
+    0,
+    2,
+    281320357888,
+    1073741824
+   ],
+   [
+    5,
+    1,
+    2,
+    298500227072,
+    1073741824
+   ],
+   [
+    5,
+    2,
+    2,
+    289910292480,
+    1073741824
+   ],
+   [
+    5,
+    3,
+    2,
+    307090161664,
+    1073741824
+   ]
+  ],
+  "device_tail_nmus": 8,
+  "tail_read_bandwidth_MBps": 64,
+  "tail_nmu_endpoints": [
+   {
+    "source": "tail_noc/nmu0/S_AXI_nmu",
+    "site": 27,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu1/S_AXI_nmu",
+    "site": 29,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu2/S_AXI_nmu",
+    "site": 30,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu3/S_AXI_nmu",
+    "site": 31,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu4/S_AXI_nmu",
+    "site": 32,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu5/S_AXI_nmu",
+    "site": 33,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu6/S_AXI_nmu",
+    "site": 35,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   },
+   {
+    "source": "tail_noc/nmu7/S_AXI_nmu",
+    "site": 37,
+    "targets": [
+     "HBM0_PORT1_hbmc",
+     "HBM0_PORT3_hbmc",
+     "HBM1_PORT1_hbmc",
+     "HBM1_PORT3_hbmc",
+     "HBM2_PORT1_hbmc",
+     "HBM2_PORT3_hbmc",
+     "HBM3_PORT1_hbmc",
+     "HBM3_PORT3_hbmc",
+     "HBM4_PORT1_hbmc",
+     "HBM4_PORT3_hbmc",
+     "HBM5_PORT1_hbmc",
+     "HBM5_PORT3_hbmc",
+     "HBM6_PORT1_hbmc",
+     "HBM6_PORT3_hbmc",
+     "HBM7_PORT1_hbmc",
+     "HBM8_PORT1_hbmc",
+     "HBM8_PORT3_hbmc",
+     "HBM9_PORT1_hbmc",
+     "HBM9_PORT3_hbmc",
+     "HBM10_PORT1_hbmc",
+     "HBM10_PORT3_hbmc",
+     "HBM11_PORT1_hbmc",
+     "HBM11_PORT3_hbmc",
+     "HBM12_PORT1_hbmc",
+     "HBM12_PORT3_hbmc",
+     "HBM13_PORT1_hbmc",
+     "HBM13_PORT3_hbmc",
+     "HBM14_PORT1_hbmc",
+     "HBM14_PORT3_hbmc",
+     "HBM15_PORT1_hbmc"
+    ]
+   }
+  ]
+ },
+ "image_id": 3349482331,
+ "pdi": {
+  "file": "tflux_v80.pdi",
+  "bytes": 78920384,
+  "sha256": "5f4c946144014eb21f2757524137bbbcd3fca10cdf863efa9f104dcb27934b58"
+ }
+}

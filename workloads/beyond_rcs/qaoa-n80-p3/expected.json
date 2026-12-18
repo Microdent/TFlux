@@ -1,0 +1,32 @@
+{
+ "path": "qaoa-n80-p3",
+ "plan_sha256": "3f585e5268ccefa429489c1a324e0bd3523832a2f9c8c02869a1ac0ddbd9a06c",
+ "source": "bit-exact software model of the engines (FP32, the engines' order of operations)",
+ "sector_values": [
+  {
+   "sector": 0,
+   "real": -5.8541395446809474e-06,
+   "imag": -1.6608975101917167e-06
+  },
+  {
+   "sector": 1,
+   "real": 0.0,
+   "imag": 0.0
+  },
+  {
+   "sector": 2,
+   "real": 0.0,
+   "imag": 0.0
+  },
+  {
+   "sector": 3,
+   "real": -4.6539939830836374e-06,
+   "imag": 2.450537067488767e-06
+  },
+  {
+   "sector": 4,
+   "real": 5.59821700107932e-08,
+   "imag": -2.0932675681706314e-07
+  }
+ ]
+}

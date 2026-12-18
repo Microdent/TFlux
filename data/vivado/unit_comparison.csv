@@ -1,0 +1,3 @@
+unit,clock_mhz,wns_ns,luts,logic_luts,lutrams,srls,ffs,ramb36,ramb18,urams,dsps
+gate unit (GU),750,0.042,103,22,0,81,823,0,0,0,64
+accumulator unit,750,0.004,857,855,0,2,3657,0,0,0,72
