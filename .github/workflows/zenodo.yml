@@ -1,0 +1,54 @@
+name: Upload to Zenodo
+
+# Every push to this branch, and every re-run, archives COMMIT of the
+# artifact with git archive, checks that the archive unpacks to the tree of
+# that commit and uploads it into the Zenodo draft RECORD, replacing a file of
+# the same name. Nothing is published.
+on:
+  push:
+    branches: [zenodo]
+
+env:
+  COMMIT: main          # branch, tag or commit; a branch means its latest commit at run time
+  RECORD: "25325613"
+  ARCHIVE: TFlux.zip
+  PREFIX: TFlux
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zenodo-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build the archive
+        run: |
+          git fetch --no-tags --depth=1 origin "$COMMIT"
+          sha=$(git rev-parse "FETCH_HEAD^{commit}")
+          echo "SHA=$sha" >> "$GITHUB_ENV"
+          echo "Archiving $COMMIT at $sha"
+          git archive --format=zip --prefix="$PREFIX/" -o "$RUNNER_TEMP/$ARCHIVE" "$sha"
+          ls -l "$RUNNER_TEMP/$ARCHIVE"
+
+      - name: Check the archive against the commit
+        run: |
+          mkdir "$RUNNER_TEMP/check"
+          unzip -q "$RUNNER_TEMP/$ARCHIVE" -d "$RUNNER_TEMP/check"
+          cd "$RUNNER_TEMP/check/$PREFIX"
+          git init -q
+          git add -A -f
+          test "$(git write-tree)" = "$(git -C "$GITHUB_WORKSPACE" rev-parse "$SHA^{tree}")"
+          echo "The archive unpacks to the tree of $SHA."
+
+      - name: Upload into the Zenodo draft
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 upload.py "$RECORD" "$RUNNER_TEMP/$ARCHIVE"
+          echo "Uploaded $ARCHIVE of $COMMIT at $SHA into Zenodo draft $RECORD (not published)." >> "$GITHUB_STEP_SUMMARY"
